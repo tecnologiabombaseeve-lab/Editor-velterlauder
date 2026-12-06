@@ -1,0 +1,8 @@
+{
+  "name": "AetherGlass Studio 26.3",
+  "short_name": "AetherGlass",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05060a",
+  "theme_color": "#05060a"
+}
